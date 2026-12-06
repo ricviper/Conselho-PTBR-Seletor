@@ -1,0 +1,6 @@
+*.zip
+*.kpf
+*.bak
+*.conselho_backup
+release/*
+!release/.gitkeep
