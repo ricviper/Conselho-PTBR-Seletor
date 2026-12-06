@@ -30,4 +30,4 @@ As traduções continuam instaladas como KPFs normais em `mods\`. Se a Nightdive
 
 ## SHA-256
 
-`9a48ed9f50ab9a188b78617572f293b51e19309e996cf8393bfb8962bebb4449`
+`730726415f642727e2de5e46a01f58244c429e0aae628a0b7b928336c8787c76`
