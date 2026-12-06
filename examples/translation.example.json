@@ -1,0 +1,11 @@
+{
+  "signature": "PTBR-CDG-TRANSLATION",
+  "provider": "Conselho dos Guardiões",
+  "type": "fm_translation",
+  "display_name": "Hammer and Anvil — PT-BR",
+  "version": "1.0",
+  "author": "Conselho dos Guardiões",
+  "fm_id": "workshop:SEU_ID_AQUI",
+  "package_id": "HammerAndAnvil_PTBR_CDG",
+  "description": "Tradução PT-BR de Hammer and Anvil para Thief Remastered."
+}
